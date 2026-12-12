@@ -1,0 +1,35 @@
+# Invitation letters: one numbered page per `penerima` entry.
+# Activity name, schedule, and venue are read from sibling proposal.yaml.
+
+surat:
+  nomor_awal: 1
+  kode: "WRI/UND/2026"
+  lampiran: "-"
+  hal: "Undangan"
+  tempat_tanggal: "Malang, 1 Januari 2026"
+
+ttd:
+  kiri:
+    judul: "Ketua Umum WRI,"
+    nama: "Nama Ketua Umum"
+    id: "NIM. 000000000000"
+  kanan:
+    judul: "Ketua Pelaksana,"
+    nama: "Nama Ketua Pelaksana"
+    id: "NIM. 000000000000"
+
+# Each entry picks one letter format (missing both fails the build):
+#   sapaan    personal letter pronoun (`Saudara`, `Saudari`, `Bapak`, `Ibu`)
+#   delegasi  organisation letter delegation count (e.g. "dua (2)"); omits
+#             pronoun on Yth. line, closes with `Saudara`, ignores `sapaan`
+penerima:
+  - nama: "Ketua Jurusan Teknologi Informasi"
+    sapaan: "Saudara"
+    alamat: ["Politeknik Negeri Malang"]
+  - nama: "Bapak Dosen Pembina Workshop dan Riset Informatika"
+    sapaan: "Bapak"
+    alamat: ["di tempat"]
+  - nama: "Ketua HMTI Politeknik Negeri Malang"
+    sapaan: "Saudara"
+  - nama: "Ketua Workshop Elektro (WSE) UM"
+    delegasi: "dua (2)"

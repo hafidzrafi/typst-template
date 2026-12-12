@@ -1,0 +1,32 @@
+# Build output
+*.pdf
+build/
+
+# Event data carries real names and NIMs; only the template and the active-event
+# pointer are tracked.
+events/*
+!events/_template/
+!events/aktif.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.local
+credentials.json
+*.session.json
+*.token.json
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

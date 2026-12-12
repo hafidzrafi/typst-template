@@ -1,0 +1,29 @@
+# Attendance sheets: each `bagian` starts a new sheet numbered from 1.
+# Activity name, schedule, and period are read from sibling proposal.yaml.
+# `kolom` names the third column (each `baris` needs `nama` + matching key).
+# `NIM` uses the narrow reference width; text columns wrap in a wider column.
+# `kosong` appends numbered blank rows for walk-in attendees.
+bagian:
+  - judul: "PENGURUS"
+    kolom: "JABATAN"
+    baris:
+      - nama: "Nama Ketua Umum"
+        jabatan: "Ketua Umum"
+      - nama: "Nama Sekretaris"
+        jabatan: "Sekretaris"
+  - judul: "TAMU UNDANGAN"
+    kolom: "INSTANSI"
+    baris:
+      - nama: "Nama Dosen Pembina"
+        instansi: "Dosen Pembina WRI"
+  - judul: "PANITIA"
+    kolom: "NIM"
+    baris:
+      - nama: "Nama Ketua Pelaksana"
+        nim: "000000000000"
+  - judul: "PESERTA"
+    kolom: "NIM"
+    kosong: 4
+    baris:
+      - nama: "Nama Peserta"
+        nim: "000000000000"

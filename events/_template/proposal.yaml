@@ -1,0 +1,156 @@
+# Proposal data. Copy this directory to events/<slug>/ and fill in your event.
+# `nama` excludes the organization; `organisasi` is appended on every mention.
+# Markup: `_italic_` only (other Typst symbols render literally).
+# `tema` uses normal casing; banners uppercase it and raise English ordinals (12th).
+
+nama: "_Hacktoberfest_ 2026 – _From Localhost To Open Web_"
+tema: "_Hacktoberfest 2026 – From Localhost To Open Web_"
+organisasi: "Workshop dan Riset Informatika"
+institusi: "Politeknik Negeri Malang"
+periode: "2026/2027"
+
+ketua_pelaksana:
+  nama: "Ketua Pelaksana"
+  nim: "000000000000"
+  prodi: "D-IV Sistem Informasi Bisnis"
+  jurusan: "Teknologi Informasi"
+  alamat: "Alamat Ketua Pelaksana"
+  telp: "000000000000"
+
+jadwal:
+  hari: "Sabtu"
+  tanggal: 31
+  bulan: "Oktober"
+  tahun: 2026
+  waktu: "08.30 – 13.30 WIB"
+  tempat: "Ruang LSI 1, LSI 2, LSI 3 Lantai 6 Gedung Teknik Sipil Politeknik Negeri Malang"
+
+peserta:
+  jumlah: 60
+  keterangan: "Mahasiswa Jurusan Teknologi Informasi Politeknik Negeri Malang"
+
+administrasi:
+  tempat_surat: "Malang"
+  tanggal_surat: "12 Oktober 2026"
+
+pejabat:
+  ketum_wri:
+    nama: "Ketua Umum WRI"
+    nim: "000000000000"
+  pembina:
+    nama: "Dosen Pembina WRI"
+    nip: "000000000000000000"
+  ketua_hmiti:
+    nama: "Ketua HMTI"
+    nim: "000000000000"
+
+narasi:
+  latar_belakang:
+    - "_Hacktoberfest_ adalah acara tahunan tingkat global yang diselenggarakan selama bulan Oktober. Acara ini mendorong pengembang sumber terbuka untuk berkontribusi pada repositori melalui permintaan pull (_Pull Request_)."
+    - "Workshop dan Riset Informatika (WRI) sebagai salah satu komunitas yang bergerak di bidang teknologi informasi tentunya memiliki tujuan untuk meningkatkan kemampuan dan pemahaman anggotanya terhadap perkembangan teknologi yang ada. Melalui adanya _event Hacktoberfest_ diharapkan anggota WRI dapat berkontribusi secara aktif untuk turut serta meramaikan _event_ yang ada sekaligus belajar mengenai hal baru."
+  landasan: "AD/ART Workshop dan Riset Informatika Politeknik Negeri Malang 2026/2027."
+  tujuan:
+    - "Memperkenalkan _event Hacktoberfest_ kepada seluruh peserta."
+    - "Meningkatkan pengetahuan dan pemahaman peserta mengenai _open collaboration._"
+    - "Meningkatkan pengetahuan dan pemahaman peserta mengenai mekanisme _cloud deployment_ untuk mentransformasikan aplikasi lokal menuju web publik."
+  sasaran:
+    - "Mahasiswa Jurusan Teknologi Informasi Politeknik Negeri Malang tahun 2026."
+  penutup:
+    - "Demikian proposal _Hacktoberfest 2026 – From Localhost To Open Web_ Workshop dan Riset Informatika ini kami susun dengan sesungguh-sungguhnya, guna terlaksananya program kerja Workshop dan Riset Informatika Politeknik Negeri Malang Periode 2026/2027."
+    - "Untuk merealisasikannya, kami sangat berharap kerjasama dan bantuan semua pihak yang terkait baik secara moral maupun spiritual demi kesuksesan penyelenggaraan kegiatan ini."
+    - "Atas kesediaan dan perhatian semua pihak, kami mengucapkan terima kasih."
+
+kepanitiaan:
+  pelindung: "Direktur Politeknik Negeri Malang"
+  penasehat:
+    - "Wakil Direktur III"
+    - "Dosen Pembina Kemahasiswaan"
+    - "Presiden BEM"
+  penanggung_jawab:
+    jabatan: "Ketua Umum WRI"
+    nama: "Ketua Umum WRI"
+    nim: "000000000000"
+  sekretaris:
+    nama: "Sekretaris"
+    nim: "000000000000"
+  bendahara:
+    nama: "Bendahara"
+    nim: "000000000000"
+  divisi:
+    - nama: "Sie Acara"
+      koordinator: { nama: "Koordinator Divisi 1", nim: "000000000000" }
+      anggota:
+        - { nama: "Anggota Divisi 1 Nomor 1", nim: "000000000000" }
+        - { nama: "Anggota Divisi 1 Nomor 2", nim: "000000000000" }
+    - nama: "Sie Kesekretariatan"
+      koordinator: { nama: "Koordinator Divisi 2", nim: "000000000000" }
+      anggota:
+        - { nama: "Anggota Divisi 2 Nomor 1", nim: "000000000000" }
+        - { nama: "Anggota Divisi 2 Nomor 2", nim: "000000000000" }
+    - nama: "Sie Humas"
+      koordinator: { nama: "Koordinator Divisi 3", nim: "000000000000" }
+      anggota:
+        - { nama: "Anggota Divisi 3 Nomor 1", nim: "000000000000" }
+        - { nama: "Anggota Divisi 3 Nomor 2", nim: "000000000000" }
+    - nama: "Sie Pubdekdok"
+      koordinator: { nama: "Koordinator Divisi 4", nim: "000000000000" }
+      anggota:
+        - { nama: "Anggota Divisi 4 Nomor 1", nim: "000000000000" }
+        - { nama: "Anggota Divisi 4 Nomor 2", nim: "000000000000" }
+    - nama: "Sie Konsumsi"
+      koordinator: { nama: "Koordinator Divisi 5", nim: "000000000000" }
+      anggota:
+        - { nama: "Anggota Divisi 5 Nomor 1", nim: "000000000000" }
+        - { nama: "Anggota Divisi 5 Nomor 2", nim: "000000000000" }
+    - nama: "Sie Perlengkapan"
+      koordinator: { nama: "Koordinator Divisi 6", nim: "000000000000" }
+      anggota:
+        - { nama: "Anggota Divisi 6 Nomor 1", nim: "000000000000" }
+        - { nama: "Anggota Divisi 6 Nomor 2", nim: "000000000000" }
+
+susunan_acara:
+  hari: "Sabtu, 31 Oktober 2026"
+  sesi:
+    - { waktu: "08.30 – 09.00", acara: "Registrasi dan Absensi Datang" }
+    - { waktu: "09.00 – 09.30", acara: "_Opening_ dan Sambutan" }
+    - { waktu: "09.30 – 10.15", acara: "Sesi 1: _Industry Tech Talk_" }
+    - { waktu: "10.15 – 10.35", acara: "_Ice Breaking_ dan _Sponsor Shoutout_" }
+    - { waktu: "10.35 – 12.35", acara: "Sesi 2: _Hands-on Deployment_ (Marathon)" }
+    - { waktu: "12.35 – 13.15", acara: "_Showcase, Peer Review_, dan _Submission_" }
+    - { waktu: "13.15 – 13.30", acara: "Absensi Pulang" }
+
+anggaran:
+  # Sources with `rincian` render as headings over their sub-items; plain
+  # `{ uraian, jumlah }` entries render as numbered rows. Funding total prints
+  # as Biaya on the endorsement sheet and need not equal total expenditure.
+  sumber_dana:
+    - uraian: "Swadana"
+      rincian:
+        - { uraian: "Kas WRI", jumlah: 600000 }
+  pengeluaran:
+    - sie: "Sie Acara"
+      butir:
+        - { uraian: "_Reward Games_", qty: 5, satuan: "orang", harga: 10000 }
+    - sie: "Sie Kesekretariatan"
+      butir:
+        - { uraian: "Cetak Presensi Peserta", qty: 16, satuan: "lembar", harga: 500 }
+        - { uraian: "Cetak Proposal", qty: 15, satuan: "lembar", harga: 500 }
+        - { uraian: "Cetak Surat Peminjaman Lift", qty: 3, satuan: "lembar", harga: 500 }
+        - { uraian: "Cetak Undangan", qty: 6, satuan: "lembar", harga: 500 }
+        - { uraian: "Cetak LPJ", qty: 20, satuan: "lembar", harga: 500 }
+        - { uraian: "Materai Rp10.000", jumlah: 12000 }
+        - { uraian: "Cetak Surat Peminjaman Ruangan", qty: 3, satuan: "lembar", harga: 500 }
+    - sie: "Sie Konsumsi"
+      butir:
+        - uraian: "Konsumsi Peserta"
+          sub:
+            - { uraian: "Roti", qty: 80, satuan: "pcs", harga: 2000 }
+            - { uraian: "Aqua Gelas", qty: 2, satuan: "pack", harga: 43250 }
+        - uraian: "Konsumsi Tamu Undangan"
+          sub:
+            - { uraian: "Roti", qty: 6, satuan: "kotak", harga: 13000 }
+            - { uraian: "Air Mineral 330ml", jumlah: 15000 }
+    - sie: "Sie Perlengkapan"
+      butir:
+        - { uraian: "X-banner", jumlah: 87000 }
+        - { uraian: "Plakat", jumlah: 80000 }

@@ -1,0 +1,4 @@
+# Which event `typst compile proposal.typ` and the editor preview render.
+# Switching events means editing this one line, not the entry points.
+# `--input data=events/<slug>/proposal.yaml` still overrides it for one build.
+event: _template

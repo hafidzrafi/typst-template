@@ -1,0 +1,165 @@
+{
+  "paper": [
+    595.28,
+    841.89
+  ],
+  "tolerance": 0.6,
+  "overflow_tolerance": 1.0,
+  "page_count": 12,
+  "fonts": [
+    "TimesNewRomanPSMT",
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPS-ItalicMT",
+    "TimesNewRomanPS-BoldItalicMT"
+  ],
+  "frame": {
+    "left": 113.39,
+    "right": 538.63,
+    "top": 85.04,
+    "bottom": 756.85
+  },
+  "body_pitch": {
+    "value": 20.7,
+    "tolerance": 0.5,
+    "anchor": "PENDAHULUAN"
+  },
+  "banner": {
+    "height": 22.0,
+    "count": 10,
+    "tolerance": 0.5
+  },
+  "heading_gap": {
+    "tolerance": 0.5,
+    "leading": 20.0,
+    "expected": {
+      "SURAT PERNYATAAN": 15.14,
+      "LEMBAR PENGESAHAN": 15.14,
+      "PENDAHULUAN": 15.14,
+      "DAFTAR PANITIA OFFLINE": 15.14
+    }
+  },
+  "banner_data": {
+    "anchors": [
+      "PROPOSAL KEGIATAN",
+      "LEMBAR PENGESAHAN",
+      "DAFTAR PANITIA OFFLINE"
+    ],
+    "fields": [
+      "nama",
+      "organisasi"
+    ]
+  },
+  "theme_case": {
+    "field": "tema",
+    "section_anchor": "TEMA KEGIATAN"
+  },
+  "letter_frame": {
+    "left": 80.55,
+    "right": 53.71
+  },
+  "letter_signature": {
+    "anchor": "Hormat kami,"
+  },
+  "roster_columns": {
+    "anchor": "SUSUNAN KEPANITIAAN",
+    "colon": 205.54,
+    "value": 211.88,
+    "nim": 437.28
+  },
+  "table_widths": [
+    411.12,
+    425.04,
+    405.12
+  ],
+  "table_tolerance": 1.0,
+  "approval_anchor": "LEMBAR PENGESAHAN",
+  "approval_items": 8,
+  "signature_columns": {
+    "anchor": "LEMBAR PENGESAHAN",
+    "top": "Ketua Umum WRI,",
+    "centre": "Mengetahui dan menyetujui,"
+  },
+  "rab_anchor": "ALOKASI DANA",
+  "rab_end": "PENUTUP",
+  "sections": [
+    {
+      "anchor": "PROPOSAL KEGIATAN",
+      "contains": [
+        "PROPOSAL KEGIATAN"
+      ]
+    },
+    {
+      "anchor": "SURAT PERNYATAAN",
+      "contains": [
+        "SURAT PERNYATAAN"
+      ]
+    },
+    {
+      "anchor": "LEMBAR PENGESAHAN",
+      "contains": [
+        "LEMBAR PENGESAHAN"
+      ]
+    },
+    {
+      "anchor": "PENDAHULUAN",
+      "contains": [
+        "1.1. Latar Belakang",
+        "1.2. Landasan Kegiatan",
+        "NAMA KEGIATAN",
+        "TEMA KEGIATAN",
+        "TUJUAN KEGIATAN"
+      ]
+    },
+    {
+      "anchor": "WAKTU DAN TEMPAT KEGIATAN",
+      "contains": [
+        "SASARAN KEGIATAN"
+      ]
+    },
+    {
+      "anchor": "SUSUNAN KEPANITIAAN",
+      "contains": []
+    },
+    {
+      "anchor": "SUSUNAN ACARA",
+      "contains": []
+    },
+    {
+      "anchor": "ALOKASI DANA",
+      "contains": [
+        "SUMBER DANA"
+      ]
+    },
+    {
+      "anchor": "PENUTUP",
+      "contains": []
+    },
+    {
+      "anchor": "DAFTAR PANITIA OFFLINE",
+      "contains": []
+    }
+  ],
+  "absensi": {
+    "columns_nim": [
+      77.78,
+      110.9,
+      281.93,
+      364.75,
+      456.58,
+      540.7
+    ],
+    "columns_teks": [
+      77.78,
+      110.9,
+      246.58,
+      364.58,
+      456.46,
+      540.7
+    ],
+    "table_top": 219.16,
+    "header_top": 221.4,
+    "first_row_top": 245.64,
+    "row_pitch": 28.14,
+    "head_gap": 8.5
+  }
+}
