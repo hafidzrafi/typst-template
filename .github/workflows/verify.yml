@@ -1,0 +1,43 @@
+name: Verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: typst-community/setup-typst@v5
+        with:
+          typst-version: "0.15.1"
+
+      - uses: astral-sh/setup-uv@v10
+
+      - name: Check required font
+        run: typst fonts | grep -qi "times new roman"
+
+      - name: Lint and type-check verifier
+        run: |
+          uvx ruff check --select E,F,I,UP,B,SIM,RUF verify.py
+          uvx ruff format --check verify.py
+          uvx ty check verify.py
+
+      - name: Compile and verify fixture documents
+        run: |
+          typst compile proposal.typ /tmp/proposal.pdf --input data=events/_template/proposal.yaml
+          uv run verify.py /tmp/proposal.pdf --data events/_template/proposal.yaml --genericity
+          typst compile undangan.typ /tmp/undangan.pdf --input data=events/_template/undangan.yaml
+          uv run verify.py /tmp/undangan.pdf --data events/_template/undangan.yaml
+          typst compile absensi.typ /tmp/absensi.pdf --input data=events/_template/absensi.yaml
+          uv run verify.py /tmp/absensi.pdf --data events/_template/absensi.yaml
